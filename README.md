@@ -2,9 +2,6 @@
 
 > A professional, fully-responsive café website built with pure HTML, CSS, and JavaScript.
 
-**Live Demo:** Open `index.html` in any browser  
-**Pitch Deck:** Open `pitch.html`
-
 ---
 
 ## 🏗️ Project Structure
@@ -45,39 +42,6 @@ aromas-cafe/
 
 **Fonts:** Playfair Display (headings) + DM Sans (body) + Caveat (accents)
 
-## 🚀 Deployment
-
-**Option 1 — GitHub Pages (Free)**
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git remote add origin https://github.com/YOUR_USERNAME/aromas-cafe.git
-git push -u origin main
-# Enable GitHub Pages in repo Settings > Pages
-```
-
-**Option 2 — Netlify (Free, drag & drop)**
-1. Go to [netlify.com](https://netlify.com)
-2. Drag the `aromas-cafe/` folder into the deploy zone
-3. Site is live in 30 seconds
-
-**Option 3 — Custom hosting**  
-Upload all files to any shared hosting (Hostinger ~₹70/month, GoDaddy, etc.)
-
-## 📋 Customisation Guide
-
-### Update menu items
-In `index.html`, find `<!-- COFFEE -->` (or Brunch/Cold/Pastry) and edit the `.menu-card` blocks.
-
-### Change hours
-Search for `hours-row` in `index.html` and update the text.
-
-### Add real photos
-Replace `.gallery-placeholder` divs with `<img src="your-photo.jpg" alt="..." />` tags.
-
-### Change colors
-Edit CSS variables in `style.css` under `:root { }`.
 
 ## 🛠️ Tech Stack
 
@@ -87,15 +51,6 @@ Edit CSS variables in `style.css` under `:root { }`.
 - **Fonts** — Google Fonts (Playfair Display, DM Sans)
 - **No frameworks** — Zero dependencies, zero monthly fees
 
-## 📊 SEO Checklist
 
-- [x] `<meta name="description">` with local keywords
-- [x] Semantic HTML tags (`<header>`, `<nav>`, `<section>`, `<footer>`)
-- [x] Location keywords: "Indiranagar", "Bengaluru", "specialty coffee"
-- [ ] Add `og:image` meta tag (add your café photo)
-- [ ] Submit to Google Search Console after deployment
-- [ ] Link from Google Business Profile
-
----
 
 *Built as a real-world web development project — June 2025*
